@@ -230,4 +230,12 @@ MIT License — see [LICENSE](LICENSE)
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2409-count-days-spent-together](https://github.com/shreyas026/LEETCODE/tree/main/2409-count-days-spent-together/) | Easy |
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0046-permutations](https://github.com/shreyas026/LEETCODE/tree/main/0046-permutations/) | Medium |
+## Backtracking
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0046-permutations](https://github.com/shreyas026/LEETCODE/tree/main/0046-permutations/) | Medium |
 <!---LeetCode Topics End-->
