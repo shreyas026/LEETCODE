@@ -235,6 +235,7 @@ MIT License — see [LICENSE](LICENSE)
 | ------- | ------- |
 | [0046-permutations](https://github.com/shreyas026/LEETCODE/tree/main/0046-permutations/) | Medium |
 | [0078-subsets](https://github.com/shreyas026/LEETCODE/tree/main/0078-subsets/) | Medium |
+| [0682-baseball-game](https://github.com/shreyas026/LEETCODE/tree/main/0682-baseball-game/) | Easy |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -244,4 +245,12 @@ MIT License — see [LICENSE](LICENSE)
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0078-subsets](https://github.com/shreyas026/LEETCODE/tree/main/0078-subsets/) | Medium |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0682-baseball-game](https://github.com/shreyas026/LEETCODE/tree/main/0682-baseball-game/) | Easy |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0682-baseball-game](https://github.com/shreyas026/LEETCODE/tree/main/0682-baseball-game/) | Easy |
 <!---LeetCode Topics End-->
