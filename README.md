@@ -257,4 +257,12 @@ MIT License — see [LICENSE](LICENSE)
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0183-customers-who-never-order](https://github.com/shreyas026/LEETCODE/tree/main/0183-customers-who-never-order/) | Easy |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/shreyas026/LEETCODE/tree/main/0278-first-bad-version/) | Easy |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/shreyas026/LEETCODE/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
