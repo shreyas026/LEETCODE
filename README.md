@@ -253,4 +253,8 @@ MIT License — see [LICENSE](LICENSE)
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0682-baseball-game](https://github.com/shreyas026/LEETCODE/tree/main/0682-baseball-game/) | Easy |
+## Database
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0183-customers-who-never-order](https://github.com/shreyas026/LEETCODE/tree/main/0183-customers-who-never-order/) | Easy |
 <!---LeetCode Topics End-->
