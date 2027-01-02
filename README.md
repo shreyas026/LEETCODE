@@ -229,6 +229,7 @@ MIT License — see [LICENSE](LICENSE)
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/shreyas026/LEETCODE/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2409-count-days-spent-together](https://github.com/shreyas026/LEETCODE/tree/main/2409-count-days-spent-together/) | Easy |
 ## Array
 | Problem Name | Difficulty |
@@ -265,4 +266,8 @@ MIT License — see [LICENSE](LICENSE)
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0278-first-bad-version](https://github.com/shreyas026/LEETCODE/tree/main/0278-first-bad-version/) | Easy |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/shreyas026/LEETCODE/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 <!---LeetCode Topics End-->
